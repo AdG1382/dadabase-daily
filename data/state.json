@@ -833,6 +833,16 @@
         "YouTube: Google token refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
         "Instagram Reel: Instagram API error 500: {'message': 'An unexpected error has occurred. Please retry your request later.', 'type': 'OAuthException', 'is_transient': True, 'code': 2, 'fbtrace_id': 'AED-TyqysxeU4yPdpLvz0DZ'}"
       ]
+    },
+    {
+      "id": "DJ0051",
+      "slot": "short",
+      "date": "2026-12-14",
+      "published": false,
+      "errors": [
+        "YouTube: Google token refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "Instagram Reel: Instagram API error 500: {'message': 'An unexpected error has occurred. Please retry your request later.', 'type': 'OAuthException', 'is_transient': True, 'code': 2, 'fbtrace_id': 'Aa6u1TcrCuryVOBQh-lRS0q'}"
+      ]
     }
   ]
 }
