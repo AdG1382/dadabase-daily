@@ -877,6 +877,16 @@
       "errors": [
         "YouTube: Google token refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}"
       ]
+    },
+    {
+      "id": "DJ0135",
+      "slot": "short",
+      "date": "2026-12-17",
+      "published": true,
+      "ig_reel_id": "17970506958250156",
+      "errors": [
+        "YouTube: Google token refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}"
+      ]
     }
   ]
 }
