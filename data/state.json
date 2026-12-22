@@ -979,6 +979,16 @@
       "date": "2026-12-22",
       "published": true,
       "ig_id": "18133679542848203"
+    },
+    {
+      "id": "DJ0080",
+      "slot": "short",
+      "date": "2026-12-23",
+      "published": true,
+      "ig_reel_id": "18122011640107619",
+      "errors": [
+        "YouTube: Google token refresh failed (400): {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}"
+      ]
     }
   ]
 }
